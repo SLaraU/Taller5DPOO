@@ -1,0 +1,13 @@
+Cliente: Sebastian
+Dirección: Calle 19 # 3-4
+----------------
+Hamburguesa Sencilla
+            12000
+Combo Especial
+ Descuento: 0.07
+            15809
+Hamburguesa Sencilla    +Papas                2000    -Tomate            14000
+----------------
+Precio Neto:  41809
+IVA:          7943
+Precio Total: 49752
